@@ -1,0 +1,1 @@
+pienso que se tiene que agregar en la tabla productos una columna que se llama ruta_imagen, para que ingresemos el href de la ubicacion de la imagen para poder utilizarla y mostrar la imagen en el html
